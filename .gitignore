@@ -1,0 +1,11 @@
+# Backend
+backend/node_modules/
+backend/.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
